@@ -21,11 +21,11 @@ Além dessas funções, o aplicativo conta com **pesquisa** para localizar títu
 
 ## Download oficial para Android
 
-### [Baixar Cineluvra 2.2.1.apk](https://github.com/SrDanvers/cineluvra-atualizacoes/releases/download/v2.2.1/Cineluvra-2.2.1.apk)
+### [Baixar Cineluvra 2.2.1.apk](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v2.2.1/Cineluvra-2.2.1.apk)
 
 **Versão oficial publicada: 2.2.1**. O arquivo `update.json` reflete a versão publicada.
 
-[Detalhes da versão 2.2.1](https://github.com/SrDanvers/cineluvra-atualizacoes/releases/tag/v2.2.1)
+[Detalhes da versão 2.2.1](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v2.2.1)
 
 ## Atualizações
 

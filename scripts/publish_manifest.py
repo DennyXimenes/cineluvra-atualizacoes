@@ -12,7 +12,7 @@ from urllib.parse import quote
 import zipfile
 
 APP_ID = "br.com.dennyximenes.cineluvra"
-REPOSITORY = "SrDanvers/cineluvra-atualizacoes"
+REPOSITORY = "DennyXimenes/cineluvra-atualizacoes"
 CERT_SHA256 = "269da380880d92774b52213e3621c3927a222eb2593c6360bfc07de493066568"
 APPROVED_NATIVE_DEX_SHA256 = "d43c18ed0f3759601bcd0b12e85e9622176560cf90ba32899450bee9e4e00b81"
 # 2.0.9: fontes do player numerado e MandatoryUpdateGate revisadas;
