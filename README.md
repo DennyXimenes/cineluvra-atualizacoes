@@ -6,36 +6,38 @@
   <strong>Filmes, séries e animes em um só lugar.</strong>
 </p>
 
-O **Cineluvra** é um aplicativo Android com navegação organizada para explorar filmes, séries e animes, pesquisar títulos e salvar seus favoritos. O aplicativo foi desenvolvido para uma experiência simples e visualmente agradável no celular.
+O **Cineluvra** é um aplicativo Android de entretenimento com identidade visual própria e navegação organizada.
 
-## Conheça o Cineluvra
+## Baixe o Cineluvra 4.1.0
 
-| Catálogo | Continuar assistindo | Favoritos |
-|:---:|:---:|:---:|
-| ![Catálogo organizado](assets/cineluvra-catalogo.svg) | ![Continuar assistindo](assets/cineluvra-continuar.svg) | ![Favoritos](assets/cineluvra-favoritos.svg) |
-| Explore categorias e descubra títulos. | Volte aos títulos e episódios acessados. | Guarde seus conteúdos preferidos. |
+[![Download do APK](https://img.shields.io/badge/Download-Cineluvra%204.1.0-6C3FD2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v4.1.0-visitante-teste/Cineluvra-4.1.0-modo-visitante.apk)
 
-Além dessas funções, o aplicativo conta com **pesquisa** para localizar títulos com mais facilidade.
+**Versão atual disponibilizada:** 4.1.0 — modo visitante (experimental).
 
-*As imagens desta página são artes ilustrativas originais. Não representam capturas de tela reais nem garantem a disponibilidade de reprodução dos títulos.*
+### Destaques
 
-## Download oficial para Android
+- Nova identidade visual do Cineluvra.
+- Navegação simplificada e modo visitante.
+- Opções e avisos antigos removidos da interface.
+- Lógica de reprodução preservada nesta revisão.
 
-### [Baixar Cineluvra 2.2.1.apk](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v2.2.1/Cineluvra-2.2.1.apk)
+| Informação | Detalhe |
+|---|---|
+| Plataforma | Android |
+| Arquivo | Cineluvra-4.1.0-modo-visitante.apk |
+| Tamanho | 54,9 MiB |
+| Instalação | Manual |
+| Identificador Android | `com.drama.videdrama` |
+| Estado | Experimental; testes em aparelho pendentes |
 
-**Versão oficial publicada: 2.2.1**. O arquivo `update.json` reflete a versão publicada.
+[Detalhes da publicação](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.1.0-visitante-teste) · [Metadados e verificação de integridade](release.json)
 
-[Detalhes da versão 2.2.1](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v2.2.1)
+## Instalação e atualizações
 
-## Atualizações
+O APK atual usa um identificador e uma assinatura diferentes dos do aplicativo anterior. Ele precisa ser instalado separadamente; não desinstale o aplicativo anterior para tentar atualizá-lo. O endpoint legado `update.json` permanece isolado para evitar uma atualização incompatível. A distribuição atual é manual, por meio do link acima.
 
-As atualizações oficiais são disponibilizadas na seção **Releases**. O `update.json` é sincronizado com a publicação oficial. O arquivo `catalogo-extra.json` permite adicionar metadados de novos títulos por atualização remota, sem autorizar reprodução de obras protegidas.
-
-A reprodução dos conteúdos depende da disponibilidade das fontes de vídeo utilizadas.
+O teste de execução no Android e a remoção definitiva do banner USER Q&A ainda precisam ser confirmados. A reprodução depende das fontes autorizadas e disponíveis.
 
 ---
 
-<p align="center">
-  <strong>CRIADO POR DENNY XIMENES</strong><br>
-  <sub>Cineluvra — Aplicativo Android</sub>
-</p>
+<p align="center"><strong>CRIADO POR DENNY XIMENES</strong><br><sub>Cineluvra — Aplicativo Android</sub></p>
