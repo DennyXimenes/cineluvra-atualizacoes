@@ -1,43 +1,32 @@
-<p align="center">
-  <img src="assets/cineluvra-banner.svg" alt="Cineluvra: seu universo de entretenimento. Filmes, séries e animes. Criado por Denny Ximenes." width="100%">
-</p>
+<p align="center"><img src="assets/cineluvra-icone.png" width="120" alt="Ícone do Cineluvra" /></p>
+<h1 align="center">Cineluvra</h1>
+<p align="center">Filmes, séries e animes em um só lugar.</p>
 
-<p align="center">
-  <strong>Filmes, séries e animes em um só lugar.</strong>
-</p>
+<p align="center"><a href="https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v4.1.0/Cineluvra-4.1.0-modo-visitante.apk"><img src="https://img.shields.io/badge/Download-Cineluvra%204.1.0-6C3FD2?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Baixar Cineluvra 4.1.0"/></a></p>
 
-O **Cineluvra** é um aplicativo Android de entretenimento com identidade visual própria e navegação organizada.
+## Versão disponível: 4.1.0
 
-## Baixe o Cineluvra 4.1.0
-
-[![Download do APK](https://img.shields.io/badge/Download-Cineluvra%204.1.0-6C3FD2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v4.1.0-visitante-teste/Cineluvra-4.1.0-modo-visitante.apk)
-
-**Versão atual disponibilizada:** 4.1.0 — modo visitante (experimental).
-
-### Destaques
-
-- Nova identidade visual do Cineluvra.
+- Nova identidade visual.
 - Navegação simplificada e modo visitante.
-- Opções e avisos antigos removidos da interface.
 - Lógica de reprodução preservada nesta revisão.
+- Download e instalação manual no Android.
 
 | Informação | Detalhe |
 |---|---|
-| Plataforma | Android |
+| Versão | 4.1.0 |
 | Arquivo | Cineluvra-4.1.0-modo-visitante.apk |
 | Tamanho | 54,9 MiB |
-| Instalação | Manual |
 | Identificador Android | `com.drama.videdrama` |
-| Estado | Experimental; testes em aparelho pendentes |
+| Canal | Experimental |
 
-[Detalhes da publicação](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.1.0-visitante-teste) · [Metadados e verificação de integridade](release.json)
+[Download do APK](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v4.1.0/Cineluvra-4.1.0-modo-visitante.apk) · [Release 4.1.0](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.1.0) · [Metadados e integridade](release.json)
 
-## Instalação e atualizações
+## Instalação
 
-O APK atual usa um identificador e uma assinatura diferentes dos do aplicativo anterior. Ele precisa ser instalado separadamente; não desinstale o aplicativo anterior para tentar atualizá-lo. O endpoint legado `update.json` permanece isolado para evitar uma atualização incompatível. A distribuição atual é manual, por meio do link acima.
+Baixe o APK pelo link acima e instale manualmente no Android. O pacote utiliza assinatura de teste. Não há atualização automática ativa.
 
-O teste de execução no Android e a remoção definitiva do banner USER Q&A ainda precisam ser confirmados. A reprodução depende das fontes autorizadas e disponíveis.
+A execução em aparelho e a remoção definitiva do banner USER Q&A ainda precisam ser confirmadas. A reprodução depende da disponibilidade de fontes autorizadas.
 
 ---
 
-<p align="center"><strong>CRIADO POR DENNY XIMENES</strong><br><sub>Cineluvra — Aplicativo Android</sub></p>
+<p align="center"><strong>Criado por Denny Ximenes</strong></p>
