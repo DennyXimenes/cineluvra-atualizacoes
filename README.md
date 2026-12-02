@@ -4,6 +4,19 @@
 
 <p align="center"><a href="https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v4.2.1/Cineluvra-4.2.1.apk"><img src="https://img.shields.io/badge/Download-Cineluvra%204.2.1-6C3FD2?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Baixar Cineluvra 4.2.1"/></a></p>
 
+## Novo Cineluvra 4.3.2 — pré-lançamento
+
+<p align="center"><a href="https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v4.3.2/Cineluvra-4.3.2.apk"><img src="https://img.shields.io/badge/Download-Cineluvra%204.3.2-6C3FD2?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Baixar Cineluvra 4.3.2"/></a></p>
+
+- Login do cliente vinculado ao aparelho e persistente, sem limite de 30 dias da sessão.
+- Pop-up de boas-vindas apenas na primeira instalação.
+- Renovação pelo checkout automático InfinitePay; o vencimento da licença permanece independente do login.
+- Servidor 0.3.6 em produção; 24 testes locais aprovados.
+
+[Release 4.3.2](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.3.2) · [Download do APK](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v4.3.2/Cineluvra-4.3.2.apk)
+
+**Status:** versão de validação, com teste de pagamento real e execução no aparelho pendentes. A atualização automática obrigatória continua apontando para a versão estável abaixo.
+
 ## Versão estável: 4.2.1
 
 - Catálogo com identidade visual Cineluvra.
