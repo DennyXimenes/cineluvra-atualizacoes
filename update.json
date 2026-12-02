@@ -2,15 +2,15 @@
   "schema": 1,
   "applicationId": "com.drama.videdrama",
   "versionName": "4.3.2",
-  "versionCode": 40302,
+  "versionCode": 40303,
   "channel": "stable",
   "automaticUpdateEnabled": true,
   "forceUpdate": true,
-  "apkUrl": "https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v4.3.2/Cineluvra-4.3.2.apk",
-  "sha256": "69dd2c73915ec8a2da70ac1d90be1cbafcca6620f1df304baed5c7126131131f",
-  "sizeBytes": 57923847,
+  "apkUrl": "https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v4.3.2/Cineluvra-4.3.2-r2.apk",
+  "sha256": "1fddf7e4e1a06479ae3347ed7551618b5acc8442bb276b96f040e10369922d9a",
+  "sizeBytes": 57928009,
   "releaseUrl": "https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.3.2",
-  "publishedAt": "2026-12-02T14:52:42.875Z",
+  "publishedAt": "2026-12-02T15:15:30.289Z",
   "installation": "android-package-installer",
-  "notes": "Cineluvra 4.3.2: nova identidade visual, sessão persistente, boas-vindas somente na primeira instalação, planos e checkout automático InfinitePay. Reprodução preservada. Atualização necessária para validação da nova versão."
+  "notes": "Cineluvra 4.3.2 (revisão 2): nova Central de Ajuda nativa. O antigo USER Q&A agora direciona para informações de conta, planos, pagamentos e atualizações. Catálogo, reprodução, licenças e pagamentos preservados."
 }
