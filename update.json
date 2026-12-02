@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "applicationId": "com.drama.videdrama",
-  "versionName": "4.1.0",
-  "versionCode": 40010,
-  "channel": "experimental",
-  "automaticUpdateEnabled": false,
-  "apkUrl": "https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v4.1.0/Cineluvra-4.1.0-modo-visitante.apk",
-  "sha256": "f3b256320662cd1b4dff5cd364708ca718714914adc9baf73c2ccc7d2e09cac4",
-  "sizeBytes": 57617409,
-  "releaseUrl": "https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.1.0",
-  "publishedAt": "2026-12-01T18:41:11Z",
-  "installation": "manual",
-  "notes": "Versão experimental para instalação manual. Assinatura de teste e verificação estática concluída; teste de execução no Android pendente.",
-  "forceUpdate": false
+  "versionName": "4.2.1",
+  "versionCode": 40201,
+  "channel": "stable",
+  "automaticUpdateEnabled": true,
+  "forceUpdate": true,
+  "apkUrl": "https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v4.2.1/Cineluvra-4.2.1.apk",
+  "sha256": "0f022d2c6d4830b891efcbf5ecedcfff0d65f72e3cfa176be9baed219be59d66",
+  "sizeBytes": 57649193,
+  "releaseUrl": "https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.2.1",
+  "publishedAt": "2026-12-02T00:57:29.874Z",
+  "installation": "android-package-installer",
+  "notes": "Nova identidade visual do catálogo e correção definitiva da marca Cineluvra na tela de carregamento. Reprodução e licenças preservadas."
 }
