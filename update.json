@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "applicationId": "com.drama.videdrama",
-  "versionName": "4.3.2",
-  "versionCode": 40304,
+  "versionName": "4.3.3",
+  "versionCode": 40305,
   "channel": "stable",
   "automaticUpdateEnabled": true,
   "forceUpdate": true,
-  "apkUrl": "https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v4.3.2/Cineluvra-4.3.2-r3.apk",
-  "sha256": "5a64576032bfd498e18af699d9918d2c4d4fd52c9cff72487ec0d9a15d979379",
-  "sizeBytes": 57645186,
-  "releaseUrl": "https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.3.2",
-  "publishedAt": "2026-12-02T15:36:29.988Z",
+  "apkUrl": "https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v4.3.3/Cineluvra-4.3.3.apk",
+  "sha256": "7f7e38e9fc32442e3c3129215e8277087a6e73fdf27f22b142d7d1825f6dcad3",
+  "sizeBytes": 57653305,
+  "releaseUrl": "https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.3.3",
+  "publishedAt": "2026-12-03T03:16:36Z",
   "installation": "android-package-installer",
-  "notes": "Cineluvra 4.3.2 (revisão 3, compilação 40304): correção da verificação do certificado no atualizador, identificação clara da compilação e Central de Ajuda preservada. Caso o atualizador anterior apresente erro, baixe a revisão 3 pelo GitHub e instale por cima, sem desinstalar. Catálogo, reprodução e pagamentos preservados."
+  "notes": "Cineluvra 4.3.3 (compilação 40305): login único, acesso automático ao catálogo para clientes ativos e proprietário, notificação de vencimento mediante permissão do Android e renovação sem novo login. Catálogo, reprodução e pagamentos preservados. APK com a mesma assinatura definitiva; funcionamento confirmado pelo proprietário."
 }
