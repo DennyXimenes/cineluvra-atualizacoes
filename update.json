@@ -5,12 +5,12 @@
   "versionCode": 40307,
   "channel": "stable",
   "automaticUpdateEnabled": true,
-  "forceUpdate": true,
+  "forceUpdate": false,
   "apkUrl": "https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v4.3.5/Cineluvra-4.3.5-Manutencao.apk",
   "sha256": "d96489a600896a9f7aaacae53f9bf52d74928ae9551c7640d2fe8a4ecb1859a1",
   "sizeBytes": 57653371,
   "releaseUrl": "https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.3.5",
   "publishedAt": "2026-12-04T17:02:00Z",
   "installation": "android-package-installer",
-  "notes": "Cineluvra 4.3.5 (compilação 40307): versão temporária de manutenção durante a resolução dos problemas do Cineluvra. Mesmo identificador e certificado de assinatura oficial da versão 4.3.3; integridade e assinatura verificadas. Atualize por cima, sem desinstalar. A validação da execução no aparelho ainda está pendente."
+  "notes": "Cineluvra 4.3.5 (compilação 40307): versão de manutenção assinada com o certificado oficial. Atualização opcional para instalações compatíveis. A versão 4.3.6 está disponível separadamente para validação manual e utiliza outro certificado."
 }

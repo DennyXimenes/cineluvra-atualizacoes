@@ -23,7 +23,9 @@
 
 [Release 4.3.5](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.3.5) · [Download do APK](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v4.3.5/Cineluvra-4.3.5-Manutencao.apk)
 
-**Status:** atualização obrigatória para 4.3.5 habilitada, mantendo a configuração anterior do atualizador. [Metadados da atualização e integridade](update.json).
+**Status:** atualização opcional para 4.3.5. Os metadados `update.json` e `release.json` estão sincronizados. [Metadados da atualização e integridade](update.json).
+
+**Versão experimental 4.3.6 (40308):** disponível para [validação manual](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.3.6). Usa outro certificado e não é compatível com atualização por cima das versões oficiais anteriores.
 
 ## Histórico
 
