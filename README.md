@@ -2,29 +2,21 @@
 <h1 align="center">Cineluvra</h1>
 <p align="center">Filmes, séries e animes em um só lugar.</p>
 
-## Cineluvra 4.3.6 — Validação manual
+## Cineluvra 4.3.7 para Android
 
-<p align="center"><a href="https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v4.3.6/Cineluvra-4.3.6.apk"><img src="https://img.shields.io/badge/Download-Cineluvra%204.3.6-6C3FD2?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Baixar Cineluvra 4.3.6"/></a></p>
+[**Baixar o APK atual**](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/download/v4.3.7/Cineluvra-4.3.7-failover.apk) · [Notas da versão](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.3.7) · [Dados do atualizador](update.json)
 
-**Aviso:** a distribuição automática da versão 4.3.5 foi suspensa porque ela contém uma tela de manutenção incorporada ao aplicativo. A versão 4.3.6 (40308) está disponível para validação manual; a mensagem de manutenção da versão anterior não foi localizada nesse APK.
+A versão 4.3.7 consulta a [lista de servidores](servers.json) para trocar de servidor em caso de falha. A reprodução ainda precisa de validação no aparelho.
 
-- Integridade e assinaturas V2/V3 verificadas.
-- A versão utiliza um certificado diferente do certificado oficial anterior.
-- Não é compatível com atualização por cima das versões oficiais anteriores. Preserve os dados e confirme o acesso à conta antes de qualquer reinstalação.
-- A estabilidade da reprodução ainda precisa de validação.
-
-[Release 4.3.6](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.3.6) · [Metadados](update.json)
+**Instalação** — O Android exige assinaturas compatíveis para atualizar por cima de uma instalação existente. A versão 4.3.6 mudou de certificado. Se a instalação falhar, confirme o backup e o acesso à licença antes de desinstalar.
 
 ## Histórico
 
+- [4.3.6](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.3.6) — validação manual com novo certificado.
 - [4.3.5 — Manutenção](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.3.5): edição de manutenção retirada da distribuição automática; não é indicada para uso regular.
 - [4.3.3](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.3.3): sessão protegida, entrada automática no catálogo para licenças ativas e renovação sem novo login.
 - [4.3.2 — revisão 3](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.3.2): correção do atualizador e Central de Ajuda nativa.
 - [4.2.1](https://github.com/DennyXimenes/cineluvra-atualizacoes/releases/tag/v4.2.1): nova identidade visual, reprodução e licenças preservadas.
-
-## Instalação e atualização
-
-A atualização automática está temporariamente desativada. Uma nova versão com o certificado oficial será necessária para permitir a atualização sobre a instalação oficial existente, preservando os dados. Não desinstale uma versão instalada sem confirmar backup e acesso à licença.
 
 ---
 
